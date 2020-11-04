@@ -1,1 +1,1 @@
-Welcome to the community-contrib-docs wiki!
+Welcome to the Argo project contribution documentation wiki!
